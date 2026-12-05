@@ -113,5 +113,18 @@ The STM32 microcontroller collects real-time motion and navigation data from the
 
 
 
-This project is inspired from [sushs0305-arch]([https://github.com/original-creator/original-repository](https://github.com/sushs0305-arch/Flight-Controller-PCB-Design-using-STM32))
+Thankyou :)
 
+
+
+
+
+
+
+
+
+
+
+
+
+This project is inspired from [sushs0305-arch]([https://github.com/original-creator/original-repository](https://github.com/sushs0305-arch/Flight-Controller-PCB-Design-using-STM32))
