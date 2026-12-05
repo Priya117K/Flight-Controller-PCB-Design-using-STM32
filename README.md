@@ -113,4 +113,5 @@ The STM32 microcontroller collects real-time motion and navigation data from the
 
 
 
+This project is inspired from Flight-Controller-PCB-Design-using-STM32
 
